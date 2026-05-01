@@ -1,0 +1,31 @@
+dataset_root : ./LLVIP
+dataset_name : LLVIP
+seed : 3407
+have_seg_label : False
+project_name : LDCFusion
+exp_name : model-1
+resume : ~
+img_size : 320
+
+log_level : INFO
+
+
+start_epoch : 0
+num_epochs : 100
+epoch_gap : 100
+batch_size : 4
+num_workers : 0
+lr_i : 5.0e-4
+lr_f : 0.1
+momentum : 0.937
+
+coeff_content: 1.0
+coeff_ssim: 1.0
+coeff_saliency: 0.7
+coeff_fre: 1.0
+coeff_wave: 1.0
+
+# 小波内部权重
+wt_w_ll: 1.0           # 低频 LL
+wt_w_hf: 0.5           # 高频三支带
+wt_w_energy: 0.05      # 能量/亮度正则
